@@ -1,0 +1,41 @@
+# Core data science libraries
+pandas>=1.3.0
+numpy>=1.21.0
+matplotlib>=3.4.0
+seaborn>=0.11.0
+
+# Machine learning
+scikit-learn>=0.24.0
+xgboost>=1.3.0
+joblib>=1.0.0
+
+# Network analysis and graph ML
+networkx>=2.6.0
+
+# Imbalanced data handling
+imblearn>=0.0
+
+# PyTorch and PyTorch Geometric (for GNN)
+torch>=1.8.0
+torchvision>=0.9.0
+torchaudio>=0.8.0
+torch_geometric>=2.0.0
+
+# Visualization
+missingno>=0.5.0
+plotly>=5.0.0
+
+# Optional: for community detection (Louvain)
+python-louvain>=0.16
+
+# Optional: for sentiment analysis
+vaderSentiment>=3.3.2
+
+# Optional: for saving Plotly images (if you want to export as PNG, SVG, etc.)
+kaleido>=0.2.1
+
+# For clustering
+scipy>=1.7.0
+
+# For typing support (Python 3.8+ usually has these)
+typing-extensions>=4.0.0
